@@ -85,6 +85,7 @@ my solution
 | [0064-minimum-path-sum](https://github.com/yaaaminiii/leet_code/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/yaaaminiii/leet_code/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/yaaaminiii/leet_code/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/yaaaminiii/leet_code/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/yaaaminiii/leet_code/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yaaaminiii/leet_code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/yaaaminiii/leet_code/tree/master/0136-single-number) |
@@ -172,6 +173,7 @@ my solution
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/yaaaminiii/leet_code/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/yaaaminiii/leet_code/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/yaaaminiii/leet_code/tree/master/0268-missing-number) |
 | [0832-flipping-an-image](https://github.com/yaaaminiii/leet_code/tree/master/0832-flipping-an-image) |
@@ -549,4 +551,8 @@ my solution
 | [0234-palindrome-linked-list](https://github.com/yaaaminiii/leet_code/tree/master/0234-palindrome-linked-list) |
 | [0641-design-circular-deque](https://github.com/yaaaminiii/leet_code/tree/master/0641-design-circular-deque) |
 | [0876-middle-of-the-linked-list](https://github.com/yaaaminiii/leet_code/tree/master/0876-middle-of-the-linked-list) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/yaaaminiii/leet_code/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
